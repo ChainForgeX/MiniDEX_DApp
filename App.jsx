@@ -1,8 +1,8 @@
-import Staking from "./Staking";
+import DEX from "./DEX";
 
 function App(){
   return(
-    <Staking />
+    <DEX />
   );
 }
 
